@@ -5,7 +5,7 @@ Vincenty's direct and inverse formulas for computing accurate distances and bear
 Calculates the heading of coord2 from coord1. Coord1 and 2 are both tuples containing the latitude and longitude of the points. Returns a float in degrees.
 
 ### def inverse(coord1,coord2)
-Vincenty's Inverse Formula to computer an accurate distance between two points. Coord1 and 2 are both tuples containing the latitude and longitude of the points. Returns a float in meters.
+Vincenty's Inverse Formula to computer an accurate distance between two points. Coord1 and 2 are both tuples containing the latitude and longitude of the points. Returns a tuple of floats in meters and heading in degrees.
 
 ### def direct(phi1, lembda1, alpha12, s)
 Computes the latitude and longitude of a point at a give distance and heading.
